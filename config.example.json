@@ -1,0 +1,62 @@
+{
+  "agent": {
+    "workspace": "~/.myclaw/workspace",
+    "model": "claude-sonnet-4-5-20250929",
+    "maxTokens": 8192,
+    "temperature": 0.7,
+    "maxToolIterations": 20
+  },
+  "provider": {
+    "type": "anthropic",
+    "apiKey": "sk-ant-...",
+    "baseUrl": "",
+    "useResponses": false
+  },
+  "channels": {
+    "telegram": {
+      "enabled": false,
+      "token": "",
+      "allowFrom": [],
+      "proxy": "",
+      "rootDir": ""
+    },
+    "feishu": {
+      "enabled": false,
+      "appId": "",
+      "appSecret": "",
+      "verificationToken": "",
+      "encryptKey": "",
+      "port": 9876,
+      "allowFrom": []
+    },
+    "wecom": {
+      "enabled": false,
+      "token": "",
+      "encodingAESKey": "",
+      "receiveId": "",
+      "port": 9886,
+      "allowFrom": []
+    },
+    "whatsapp": {
+      "enabled": false,
+      "allowFrom": []
+    },
+    "webui": {
+      "enabled": false,
+      "allowFrom": []
+    }
+  },
+  "tools": {
+    "braveApiKey": "",
+    "execTimeout": 60,
+    "restrictToWorkspace": true
+  },
+  "skills": {
+    "enabled": true,
+    "dir": ""
+  },
+  "gateway": {
+    "host": "0.0.0.0",
+    "port": 18790
+  }
+}
